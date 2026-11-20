@@ -1,0 +1,39 @@
+/*
+Theme Name: story44
+Author: Jack Walker
+Version: 1.0
+*/
+
+body {
+  .is-style-rounded {
+    border-radius: 10px;
+    border-right: solid 1px #666;
+    border-bottom: solid 1px #666;
+  }
+  figure.is-style-rounded img {
+    border-radius: 10px;
+  }
+  .wp-block-button {
+    a {
+      font-family: var(--wp--preset--font-family--display);
+      &:hover {
+        background-color: var(--wp--preset--color--deep-slate);
+        border: solid 1px var(--wp--preset--color--cold-steel);
+      }
+    }
+  }
+  .wc-block-components-button__text {
+    font-family: var(--wp--preset--font-family--display);
+  }
+}
+
+#header,
+#footer {
+  padding: 1rem 4rem;
+}
+
+#footer {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 4rem;
+}

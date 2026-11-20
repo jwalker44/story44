@@ -1,0 +1,188 @@
+{
+  "version": 2,
+
+  "settings": {
+    "layout": {
+      "contentSize": "720px",
+      "wideSize": "1200px"
+    },
+
+    "color": {
+      "custom": false,
+      "palette": [
+        {
+          "name": "Fog Background",
+          "slug": "fog-bg",
+          "color": "#010b0a"
+        },
+        {
+          "name": "Deep Slate",
+          "slug": "deep-slate",
+          "color": "#151c24"
+        },
+        {
+          "name": "Cold Steel",
+          "slug": "cold-steel",
+          "color": "#1f2a35"
+        },
+        {
+          "name": "Ash Gray",
+          "slug": "ash",
+          "color": "#3a434d"
+        },
+        {
+          "name": "Muted Mist",
+          "slug": "mist",
+          "color": "#8a96a3"
+        },
+        {
+          "name": "Fog Text",
+          "slug": "fog-text",
+          "color": "#e3e7ea"
+        },
+        {
+          "name": "Warning Ember",
+          "slug": "ember",
+          "color": "#d96b2b"
+        }
+      ]
+    },
+
+    "typography": {
+      "fontFamilies": [
+        {
+          "name": "Bebas Neue",
+          "slug": "display",
+          "fontFamily": "\"Bebas Neue\", serif"
+        },
+        {
+          "name": "Body Serif",
+          "slug": "body",
+          "fontFamily": "ui-serif, Georgia, 'Times New Roman', serif"
+        },
+        {
+          "name": "System UI",
+          "slug": "ui",
+          "fontFamily": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont"
+        }
+      ],
+
+      "fontSizes": [
+        { "name": "Small", "slug": "sm", "size": "24px" },
+        { "name": "Base", "slug": "base", "size": "24px" },
+        { "name": "Large", "slug": "lg", "size": "24px" },
+        { "name": "XL", "slug": "xl", "size": "100px" },
+        { "name": "XXL", "slug": "xxl", "size": "140px" }
+      ]
+    }
+  },
+
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--fog-bg)",
+      "text": "var(--wp--preset--color--fog-text)"
+    },
+
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)",
+      "fontSize": "24px",
+      "lineHeight": "1.7",
+      "letterSpacing": "0.01em",
+      "fontWeight": "400"
+    },
+
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var(--wp--preset--color--ember) !important"
+        },
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "lineHeight": "1.05",
+          "letterSpacing": "-0.01em",
+          "textTransform": "uppercase"
+        }
+      },
+
+      "h1": {
+        "spacing": {
+          "margin": {
+            "top": "0"
+          }
+        },
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--xxl)",
+          "fontWeight": "400"
+        }
+      },
+
+      "h2": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--xl)",
+          "fontWeight": "400"
+        }
+      },
+
+      "h3": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--lg)",
+          "fontWeight": "400"
+        }
+      },
+
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--mist)"
+        }
+      },
+
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--cold-steel)",
+          "text": "var(--wp--preset--color--fog-text)"
+        },
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--ui)",
+          "fontSize": "24px",
+          "letterSpacing": "0.06em",
+          "textTransform": "uppercase"
+        }
+      }
+    },
+
+    "blocks": {
+      "core/paragraph": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--body)",
+          "lineHeight": "1.7"
+        },
+        "color": {
+          "text": "var(--wp--preset--color--fog-text)"
+        }
+      },
+
+      "core/site-title": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--ui)",
+          "letterSpacing": "0.12em",
+          "textTransform": "uppercase"
+        }
+      },
+
+      "core/navigation": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--ui)",
+          "fontSize": "14px",
+          "letterSpacing": "0.08em",
+          "textTransform": "uppercase"
+        }
+      },
+
+      "core/post-title": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)"
+        }
+      }
+    }
+  }
+}
