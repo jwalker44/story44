@@ -1,0 +1,68 @@
+[[Outline]]
+[[atmospherics]]
+cast [[Jonah]] | [[Blaire]]
+setting [[Briar Glen NC]] | [[Cafe Parisien]]
+## 1. NO WARNING
+
+The ringing never stopped. It filled the endlessness of space finding every small crevice and crack to spill itself into. It was an eternal fire alarm that warned Jonah of the raging dumpster fire he always worried that his life would or could become. On a bad day he practiced deep breathing to hold back the surging anxiety, on a good day, he didn't notice his Tinnitus much at all. Today, so far, was a good day, but it was early still. 
+
+With every rotation of the back, right wheel a penetrating squeal decorated a quiet, florescent lit hallway in an otherwise unremarkable office building in downtown Briar Glen, a mid-size southern city that no one besides the people who lived there ever remarked on. Jonah, like every weekday morning at this time, rolled the mail cart along its unmerry way. The wheel noise matched the pitch of Jonah's ringing ears making it undetectable to him. Others turned their heads towards the cacophony, looking at him as he passed. It made Jonah feel uneasy and scrutinized. Why did they always stare at him?
+
+To escape their gaze, he glanced down at the mail cart. In the realm of fight and flight, Jonah was most certainly a solid tick in the flight column. In the cilia like projections of letters standing upright on his cart, one protruded at an uncomfortable angle. Its corner jutting out of sync with all the other letters. Something about this letter, besides the irritation at its unconformity, caught Jonah's eye.  
+
+“Jonah? Earth to Jonah!”
+
+Jonah realized he was stopped dead center in the hallway and blocking the flow of unhappy workers who needed to complete their everyday, mundane tasks so that that they could clock out at 5pm and begin to pretend to be happy - to feel like their lives were fulfilled and meaningful, before an alarm clock told them they needed to start over. A hoard of Sisyphus' pushing their boulders around the maze of hallways and offices.
+
+“Oh…Sorry…”
+
+A smirk and a sidestep sent the coworker on his way. Jonah considered the idea that everyone  here considered him useless. Maybe they saw him as an oddity, the jokes, a binding agent that fostered connection at his expense. But if they did, they were in fact wrong, and Jonah was wrong about himself. It was all wrong today. Everything.
+
+He ambled to the side with his cart in tow in case anyone else came up behind him, creating only a partially blocked artery. He stared at the letter now in his right hand. It appeared as if it had gotten wet somehow. Tendrils of black ink ran from every letter off the side of the envelope. Jonah could not decipher any of the information. He stood paralyzed for a moment, how to complete this task? With his routine interrupted, his anxiety began to swell. The ringing temporarily hidden by activity and purpose surrounded him once more.
+
+Another worker side shuffled around him. Jonah startled. “Sorry!” he called after him. After some time and with no one in the hall, Jonah quickly folded and shoved the letter into his pant’s pocket not sure what else to do with it. Maybe nothing would come of it. Maybe no one would notice. He hated interaction, confrontation, ...problems.
+
+He dutifully delivered the mail that day, always aware of the weight of that letter in his pocket. At one vacant cubicle he noticed a large envelope with vibrant crayon scribbles lying on the cheap industrial grade beige carpeted floor. He knew this must be from Aly's daughter Samantha, an old letter to Santa Claus that never reached its intended destination, kept hidden here for the past few years to keep alive the illusion of a magical world. He picked it up and placed it back with the others tucked away on the corner of Aly's desk and smiled briefly. Normally, when he handed someone their stack of letters they rarely glanced up. He wondered if any could recognize his face. Maybe he could murder someone in the building and get away with it. He imagined a coworker trying to pick him out of a lineup with 4 other sets of tan khakis and light blue button up shirts. Time trudged forward. In case you were wondering … Jonah did not murder anyone.
+
+At the end of the day, Jonah packed up his backpack next to the whir of the sorting machine. Had he looked up, he might have noticed the murky brown stain in the ceiling tile above the sorting machine and the occasional drip of asbestos infused water falling into it, but he did not. In the parking lot he waved and smiled at a small child heavily bundled up in clothing that did not match the current weather. With the mother turned to open the SUV's sliding door, Jonah pretended to trip with a silly look on his face and arms flailing. The child laughed. The mother turned to see Jonah walking normally to his underwhelming blue Ford Escort, fishing the keys our of his pocket.  
+
+It was by some considerable luck that Jonah in fact had a girlfriend. Some number of minor miracles had lined up on the day he met her in the public library. Caught of guard, he managed to be himself for a brief few moments, just enough time for Blair to recognize in him a possibility, to see Jonah without his fears and anxieties. It was enough for a first date and even enough for 3 months of a very average relationship of meals, movies, and lackluster pottery painting.
+
+The days were getting shorter and night was approaching and with it a veil of threatening clouds. He started his car which shuddered slightly - perhaps a failing ignition coil that would need to be addressed soon with money that Jonah did not have. Tonight though he would drive to his apartment which did not have quite enough furniture or cooking utensils or much else, put on a different light blue shirt and meet Blair at their favorite restaurant. He exhaled loudly and the ringing subsided... but only a little.
+
+A little brass bell above the glass door to the Parisien announced Jonah’s arrival to all the patrons. He did not like this bell. Blair had not arrived yet. He approached the hostess and notified her of his reservation and his delayed party member. She smiled at him, like she did with every customer, and sat him at a small table by the large plate glass windows overlooking the street outside. A steady rain had been falling since Jonah left his apartment. The glossy black street appeared to writhe between the headlights of passing cars and the deep shadows that settled after they passed.
+
+The shrill sound of glass splintering against the floor startled him as well as the other chattering patrons. All was still and quiet while a large ice cube from the dropped glass slid across the floor. Managing to miss everything during its long transit, it eventually came to rest next to Jonah’s shoe. Jonah felt that everyone had tracked the path of the rogue ice cube and were now all staring at him. He shifted in his chair. The noise slowly rose again as a worker quickly ran over and scooped up the ice cube. The bell above the door rang out.
+
+Blair spotted him and gave a quick smile that oddly reminded Jonah of the hostess’ smile – one that was given out freely, a formality. She walked over to the table that was dressed in white linen and sat down in the wicker chair opposite of Jonah.  A waiter seemed to apparate next to the table startling them and handed them both a menu and filled their water glasses. He promised to return and take their order in a few moments.
+
+///
+
+Jonah set the menu down. They did not get to eat here often. They had to keep a constant eye on their money. A relentless pressure on their future goals of maybe owning a home and possibly starting a family, but occasionally they vented the boilers and allowed themselves to experience a first-class dinner. Jonah would order what he always did…the poached salmon topped with a mousseline sauce. He glanced up at Blair. What a brilliant, exotic creature he thought. Do I deserve her? Where Jonah was restrained and unexpressed, Blair was awake and authentic. They could not be more different.
+
+“Hi beautiful!” Blair responded with an eye roll.
+
+They both felt an odd presence, looked over, and startled again at the sudden appearance of their waiter. “Are we ready to order?” They turned back to each other and each gave a short subdued laugh. Confused, the waiter stood waiting with his order pad and a pencil so used up there was almost not enough of it to hold on to. Blaire ordered for both of them. She always knew what Jonah wanted and she always ordered. Jonah was comfortable with that. The waiter moved on.
+
+“Next time, he’s going to throw a smoke bomb down, yell “Shazam” and run away!” Blaire laughed. Jonah could almost always make her laugh, but sometimes he thought that was as much as he could offer her, and he wasn’t sure it was enough. Blaire shifted in her seat, which was unlike her. Jonah picked up on these small emotional discretions. His hypothalamus activated his sympathetic nervous system. He was now on high alert.
+
+“I’m glad you came?”
+
+“Of course I came!” replied Jonah. “Why would you say that?”
+
+“Oh God, you didn’t get my letter did you?”
+
+“Letter” he thought. “What letter?!?” The electric impulses in his brain lit up – searching. And then he felt it … the weight in his pocket and he remembered the tendrils of ink. Deep within him, a sadness swelled, a leviathan swimming up through his emotional core threatening to constrict around him and pull him under. He knew this letter would drown him. It would ruin him. His psyche began to sink slowly under.
+
+## 2 COMING HOME
+
+Growing up, my family never knew the importance of communication. I remember once when I was ten, my father abruptly obliterated a calm summer day. “Where is your Mom?” he asked with intensity. Adrenalin and cortisol flooded my ten year old brain which began to sprint ahead. Where was my mom? I didn’t know she was missing. What’s happened to her? My father never offered an explanation as he rushed out of the room, and seconds later we were both searching the house.
+
+The bell on top of the door to Café Parisien gave a muffled ding as the door swung open and closed. I glanced up nervously. A couple walked in and the hostess greeted them. The young woman smiled as she looked slightly up at her male companion and they were led to their seats, a table just in front of mine. With no one yet at my table sitting across from me, I was left staring awkwardly straight at them. They gave a nervous laugh in my direction. I quickly turned my head and peered out of the large plate glass window next to my table. There was a quiet dread working its way through the far recesses of my mind. I felt uneasy.
+
+After searching our house with my mother nowhere to be found, my father said “Let’s go. I need to go down to the corner store.” I realized at this point that my Father was upset. That he and my mother must have argued. At ten and with no data to go on, I began to wonder if my mother had just left our family, left me. Had she had enough? I climbed into the brown Chevy truck my father had inherited from his father. There were rust spots on the metal window ledges where sweaty arms had rested on many hot days bouncing around my grandfather’s farm. After lighting a cigarette, he cranked the engine and we were off.
+
+The street lights made the slick pavement outside glow a sickly yellow. Mixed with the headlights of cars navigating the narrow passage, the road outside seemed to wrythe slowly as if something were moving just under its surface. “Can I get you a drink while you wait?” I jumped as if someone had grabbed my shirt and shook me relentlessly from a deep sleep. The waiter stood, his legs oddly pressed into the table top as if it were holding him up. Wait? Yes… Waiting for her to arrive… Waiting to see if she would come… “No… Thank you.” He turned to move on just as a large crash followed by the tinkling sounds of glass shards striking and skidding across the floor made everyone’s head turn. A larger piece of glass slid smoothly and came to rest just by my foot under the table.
+
+The Chevy rose and fell along the undulating road. It was more like riding in a boat than a car. My father’s cigarette smoke began to fill the cab. The small crack he afforded me definitely could not handle the load. My throat narrowed to the size of a straw when inhaling it. We made a left turn and were about to crest a small hill when we both noticed her. My mother sitting on the steps of a house that was unoccupied and still in the process of being built, her hands cradling her down-turned face. She did not look up. My father did not slow down and we barrelled past her. At least we knew now where she was.
+
