@@ -26,7 +26,7 @@ He dutifully delivered the mail that day, always aware of the weight of that let
 
 At the end of the day, Jonah packed up his backpack next to the whir of the sorting machine. Had he looked up, he might have noticed the murky brown stain in the ceiling tile above the sorting machine and the occasional drip of asbestos infused water falling into it, but he did not. In the parking lot he waved and smiled at a small child heavily bundled up in clothing that did not match the current weather. With the mother turned to open the SUV's sliding door, Jonah pretended to trip with a silly look on his face and arms flailing. The child laughed. The mother turned to see Jonah walking normally to his underwhelming blue Ford Escort, fishing the keys our of his pocket.  
 
-It was by some considerable luck that Jonah in fact had a girlfriend. Some number of minor miracles had lined up on the day he met her in the public library. Caught of guard, he managed to be himself for a brief few moments, just enough time for Blair to recognize in him a possibility, to see Jonah without his fears and anxieties. It was enough for a first date and even enough for 3 months of a very average relationship of meals, movies, and lackluster pottery painting.
+It was by some considerable luck that Jonah in fact had a girlfriend. Some number of minor miracles had lined up on the day he met her in the public library. Caught of guard, he managed to be himself for a brief few moments, just enough time for Blair to recognize in him a possibility, to see Jonah without his fears and anxieties. It was enough for a first date and even enough for six months of a very average relationship of meals, movies, and lackluster pottery painting.
 
 The days were getting shorter and night was approaching and with it a veil of threatening clouds. He started his car which shuddered slightly - perhaps a failing ignition coil that would need to be addressed soon with money that Jonah did not have. Tonight though he would drive to his apartment which did not have quite enough furniture or cooking utensils or much else, put on a different light blue shirt and meet Blair at their favorite restaurant. He exhaled loudly and the ringing subsided... but only a little.
 
@@ -34,25 +34,43 @@ A little brass bell above the glass door to the Parisien announced Jonah’s arr
 
 The shrill sound of glass splintering against the floor startled him as well as the other chattering patrons. All was still and quiet while a large ice cube from the dropped glass slid across the floor. Managing to miss everything during its long transit, it eventually came to rest next to Jonah’s shoe. Jonah felt that everyone had tracked the path of the rogue ice cube and were now all staring at him. He shifted in his chair. The noise slowly rose again as a worker quickly ran over and scooped up the ice cube. The bell above the door rang out.
 
-Blair spotted him and gave a quick smile that oddly reminded Jonah of the hostess’ smile – one that was given out freely, a formality. She walked over to the table that was dressed in white linen and sat down in the wicker chair opposite of Jonah.  A waiter seemed to apparate next to the table startling them and handed them both a menu and filled their water glasses. He promised to return and take their order in a few moments.
+Blair spotted him and gave a flash of a smile that oddly reminded Jonah of the hostess’ smile – one that was given out freely, a formality. She walked over to the table that was dressed in white linen and sat down in the wicker chair opposite of Jonah.  A waiter seemed to apparate next to the table startling them and handed them both a menu and filled their water glasses. He promised to return and take their order in a few moments.
 
-///
+Jonah was always awestruck at Blair's beauty. She glanced down at her menu, a curl or black hair swept down in font of her speckled brown and golden eyes. Her full lips adorned in black lipstick pursed as she examined the menu. She dabbled in a goth appearance even as her persona radiated a life lived in optimism and hope. The ringing swelled a bit, as it usually did, when Jonah considered her exceptionalism not only in beauty but most everything. Where Jonah felt restrained and unexpressed, Blair was awake and authentic.
 
-Jonah set the menu down. They did not get to eat here often. They had to keep a constant eye on their money. A relentless pressure on their future goals of maybe owning a home and possibly starting a family, but occasionally they vented the boilers and allowed themselves to experience a first-class dinner. Jonah would order what he always did…the poached salmon topped with a mousseline sauce. He glanced up at Blair. What a brilliant, exotic creature he thought. Do I deserve her? Where Jonah was restrained and unexpressed, Blair was awake and authentic. They could not be more different.
+Jonah set his menu down. They did not get to eat here often. They kept a constant eye on their money. A relentless pressure on their future goals of maybe owning a home and possibly starting a family, but occasionally they vented the boilers and allowed themselves to experience a first-class dinner. Jonah would order what he always did…the poached salmon topped with a mousseline sauce. This evening Blair would order something she had never had before. 
 
 “Hi beautiful!” Blair responded with an eye roll.
 
 They both felt an odd presence, looked over, and startled again at the sudden appearance of their waiter. “Are we ready to order?” They turned back to each other and each gave a short subdued laugh. Confused, the waiter stood waiting with his order pad and a pencil so used up there was almost not enough of it to hold on to. Blaire ordered for both of them. She always knew what Jonah wanted and she always ordered. Jonah was comfortable with that. The waiter moved on.
 
-“Next time, he’s going to throw a smoke bomb down, yell “Shazam” and run away!” Blaire laughed. Jonah could almost always make her laugh, but sometimes he thought that was as much as he could offer her, and he wasn’t sure it was enough. Blaire shifted in her seat, which was unlike her. Jonah picked up on these small emotional discretions. His hypothalamus activated his sympathetic nervous system. He was now on high alert.
+“Next time, he’s going to throw a smoke bomb down, yell “Shazam” and run away!” Blaire laughed. Jonah could almost always make her laugh, but sometimes he thought that was as much as he could offer her, and he wasn’t sure it was enough. Tonight, though, he was going to ask her to move in with him. He wanted more time in her orbit, more time in her warmth. As if she anticipated this conversation, Blaire shifted in her seat. It was unlike her. Jonah picked up on these small emotional discretions - the forced smile and this uneasy movement. His hypothalamus activated his sympathetic nervous system. Perhaps tonight wasn't the night to propose a new living arrangement? The ringing grew louder.
 
-“I’m glad you came?”
+“I’m glad you came.”
 
 “Of course I came!” replied Jonah. “Why would you say that?”
 
-“Oh God, you didn’t get my letter did you?”
+“Oh God," Blair deflated a bit with a deep exhalation, "you didn’t get my letter did you?”
 
-“Letter” he thought. “What letter?!?” The electric impulses in his brain lit up – searching. And then he felt it … the weight in his pocket and he remembered the tendrils of ink. Deep within him, a sadness swelled, a leviathan swimming up through his emotional core threatening to constrict around him and pull him under. He knew this letter would drown him. It would ruin him. His psyche began to sink slowly under.
+“Letter” he thought. “What letter?!?” The electric impulses in his brain lit up – searching. And then he felt it … the weight in his pocket and he remembered the tendrils of ink. Deep within him, a sadness swelled, a leviathan swimming up through his emotional core threatening to constrict around him and pull him under. He knew this letter would drown him. It would ruin him. 
+
+"I wanted you to read it before I spoke the words to you." She said. "Sometimes I don't think you fully understand when I speak emotionally, and I thought reading the words would get through to you. Jonah, I just feel like whatever this is, isn't progressing. I love you, but there needs to be something more. I feel like you are always holding back. You are such a good, kind person, but I feel like you're terrified to live life." 
+
+Jonah watched as she brushed the perfect ringlet of hair and tucked it behind her ear. "I'm really sorry."
+
+Jonah felt all the energy pour out of his body and spill onto the floor beneath the table. He felt as if there was nothing left in him, a void as bleak and voluminous as the universe, a frightening expanse. There was nothing without Blair, just the endless ringing. 
+
+"I..." he froze. "...I'm... sorry Blair." He couldn't say more as much as he desperately wanted to. His mouth was open slightly, ready for the words, but his brain was now dark and mute. Nothing would come. 
+
+"Maybe I should just go." Blair said sadly and stood turning. "Bye Jonah." 
+
+She walked to the large glass door. The bell rang out as Jonah turned and gazed out at the saturated, jet black street writhing away under the glow of the passing cars. He entertained the image of greasy black tentacles rising up out that void, constricting around him and plunging him into the concreate.  
+
+"Are you ready to order or should we wait for your companion?"
+
+"No...Sorry." Jonah stood and walked past the waiter who looked quizzically after him. The dread of hearing that bell on the door was unbearable.  
+
+
 
 ## 2 COMING HOME
 

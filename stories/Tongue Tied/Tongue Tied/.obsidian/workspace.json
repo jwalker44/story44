@@ -168,7 +168,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Cast/Blaire.md",
+                "file": "Tongue Tied.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -260,15 +260,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "0cbe4bc10b7637e8",
+  "active": "3b345f2af020c4ba",
   "lastOpenFiles": [
+    "Cast/Blaire.md",
     "Tongue Tied.md",
     "Cast/Jonah.md",
     "Outline.md",
     "Meta/atmospherics.md",
     "Locations/Briar Glen NC.md",
     "Locations/Cafe Parisien.md",
-    "Cast/Blaire.md",
     "Locations",
     "atmosphere.md",
     "Meta",
