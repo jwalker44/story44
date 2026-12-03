@@ -4,7 +4,7 @@
 - [x] Does kind task for co-worker
 - [x] Defines how he got into relationship
 - [x] Goes to Cafe
-- [ ] Meets Blair - they have a comical moment together but then she tells him of the letter - it's in his pocket - he reads only first part before she leaves
+- [x] Meets Blair - they have a comical moment together but then she tells him of the letter - it's in his pocket - he reads only first part before she leaves
 - [ ] In his car outside - street preached pounds on his window - forwarning
 - [ ] He remembers childhood moment in his family with no communication
 

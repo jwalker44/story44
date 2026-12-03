@@ -52,7 +52,7 @@ They both felt an odd presence, looked over, and startled again at the sudden ap
 
 “Oh God," Blair deflated a bit with a deep exhalation, "you didn’t get my letter did you?”
 
-“Letter” he thought. “What letter?!?” The electric impulses in his brain lit up – searching. And then he felt it … the weight in his pocket and he remembered the tendrils of ink. Deep within him, a sadness swelled, a leviathan swimming up through his emotional core threatening to constrict around him and pull him under. He knew this letter would drown him. It would ruin him. 
+“Letter” he thought. “What letter?!?” The electric impulses in his brain lit up – a dazzling display of electrochemical synapses roaming, searching. And then he felt it … the weight in his pocket, and he remembered the tendrils of ink. Deep within him, a sadness swelled, a leviathan swimming up through his emotional core threatening to constrict around him and pull him under. He knew this letter would drown him. It would ruin him. 
 
 "I wanted you to read it before I spoke the words to you." She said. "Sometimes I don't think you fully understand when I speak emotionally, and I thought reading the words would get through to you. Jonah, I just feel like whatever this is, isn't progressing. I love you, but there needs to be something more. I feel like you are always holding back. You are such a good, kind person, but I feel like you're terrified to live life." 
 
@@ -60,15 +60,19 @@ Jonah watched as she brushed the perfect ringlet of hair and tucked it behind he
 
 Jonah felt all the energy pour out of his body and spill onto the floor beneath the table. He felt as if there was nothing left in him, a void as bleak and voluminous as the universe, a frightening expanse. There was nothing without Blair, just the endless ringing. 
 
-"I..." he froze. "...I'm... sorry Blair." He couldn't say more as much as he desperately wanted to. His mouth was open slightly, ready for the words, but his brain was now dark and mute. Nothing would come. 
+"I..." he froze. "...I'm... sorry Blair." He couldn't say more, as much as he desperately wanted to. His mouth was open slightly, ready for the words, but his brain was now dark and mute. Nothing would come. 
 
 "Maybe I should just go." Blair said sadly and stood turning. "Bye Jonah." 
 
-She walked to the large glass door. The bell rang out as Jonah turned and gazed out at the saturated, jet black street writhing away under the glow of the passing cars. He entertained the image of greasy black tentacles rising up out that void, constricting around him and plunging him into the concreate.  
+She walked to the large glass door. The bell rang out as Jonah turned and gazed out at the saturated, jet black street writhing away under the glow of the passing cars. He entertained the image of greasy black tentacles rising up out of that void, constricting around him and plunging him into the depths of the asphalt.  
 
 "Are you ready to order or should we wait for your companion?"
 
-"No...Sorry." Jonah stood and walked past the waiter who looked quizzically after him. The dread of hearing that bell on the door was unbearable.  
+"No...Sorry." Jonah stood and walked past the waiter who looked quizzically after him. The dread of hearing that bell on the door was unbearable but he managed it. The air outside was heavy and damp. The cloud layer had crept lower over the past hour and a deluge of rain began to fall almost instantaneously. He quickly and carelessly stepped off the curb and his foot submerged a good six inches into a pothole filled with oily rain water. 
+
+"Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness." 
+
+Pulling his drenched shoe from the miniature crater, Jonah glanced down the street. An unshaven hulk of a man wearing a black garbage bag and carrying a dripping sign lumbered in his direction unphased by the torrent of rain, yelling. Jonah quickened his pace to his parked car. 
 
 
 

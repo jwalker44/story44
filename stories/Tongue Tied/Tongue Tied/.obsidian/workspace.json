@@ -35,12 +35,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cast/Blaire.md",
+                "file": "Outline.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Blaire"
+              "title": "Outline"
             }
           }
         ]
@@ -262,10 +262,10 @@
   },
   "active": "3b345f2af020c4ba",
   "lastOpenFiles": [
-    "Cast/Blaire.md",
-    "Tongue Tied.md",
-    "Cast/Jonah.md",
     "Outline.md",
+    "Tongue Tied.md",
+    "Cast/Blaire.md",
+    "Cast/Jonah.md",
     "Meta/atmospherics.md",
     "Locations/Briar Glen NC.md",
     "Locations/Cafe Parisien.md",
