@@ -5,7 +5,7 @@
 - [x] Defines how he got into relationship
 - [x] Goes to Cafe
 - [x] Meets Blair - they have a comical moment together but then she tells him of the letter - it's in his pocket - he reads only first part before she leaves
-- [ ] In his car outside - street preached pounds on his window - forwarning
+- [x] In his car outside - street preached pounds on his window - forwarning
 - [ ] He remembers childhood moment in his family with no communication
 
 ## Chapter Two - Coming Home
