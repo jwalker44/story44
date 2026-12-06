@@ -76,11 +76,11 @@ Pulling his drenched shoe from the miniature crater, Jonah glanced down the stre
 
 In the safety of his car, Jonah rummaged through his pocket for his keys. As he was about to push the key into the car's ignition, the glass of the driver's window exploded with a heavy booming noise. Jonah jumped in his seat and jerked his head to see what had happened. The man from the street was filling the window. A flash of lightening lit his dripping, enraged face and was followed up by a sharp crack of thunder. His fist came down again on his window with such force Jonah winced expecting shards of glass to rip through his face. The glass held.
 
-"I know what you did!" the hulking figure yelled, spittle splattering the window. "For in much wisdom is much grief: and he that increaseth knowledge increaseth sorrow."
+"I know what you did!" the hulking figure yelled, spittle splattering across the window. "For in much wisdom is much grief: and he that increaseth knowledge increaseth sorrow."
 
-Jonah regained his composure turned the key to start the engine. With that the radio which had been on blared out Metallica's *Until It sleeps*. "And the dirt still stains me  ... So wash me, until I'm clean." Jonah slammed his foot down on the accelerator. The car shuttered for a brief moment before bolting, as much as a Ford Escort could bolt, away. Jonah glanced in the rearview mirror.
+Jonah regained his composure turned the key to start the engine. With that the radio which had been on blared out Metallica's *Until It sleeps*. "And the dirt still stains me  ... So wash me, until I'm clean." Jonah slammed his foot down on the accelerator. The car shuttered for a brief moment before bolting, as much as a Ford Escort could bolt, away. Jonah glanced in the rearview mirror as he turned the radio off.
 
-"I know what you did!" the man yelled after Jonah. Another flash of lightening lit him up. Jonah  read the the black sharpie scrawled letters on the soaked cardboard. "Be of good courage, and he shall strengthen your heart." - Psalm 31:24. Jonah, who did not believe in God, breathed a sigh of relief as the man receded from view.
+"I know what you did!" the man yelled after Jonah. Another flash of lightening momentarily transformed night into day. Jonah  read the the black sharpie scrawled letters on the soaked cardboard. "Be of good courage, and he shall strengthen your heart." - Psalm 31:24. Jonah, who did not believe in God, breathed a sigh of relief as the man receded from view. 
 
 
 

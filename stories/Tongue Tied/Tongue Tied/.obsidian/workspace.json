@@ -168,7 +168,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Tongue Tied.md",
+                "file": "Outline.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -260,10 +260,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "3b345f2af020c4ba",
+  "active": "0cbe4bc10b7637e8",
   "lastOpenFiles": [
-    "Outline.md",
     "Tongue Tied.md",
+    "Outline.md",
     "Cast/Blaire.md",
     "Cast/Jonah.md",
     "Meta/atmospherics.md",
