@@ -12,7 +12,7 @@
 
 - [x] Drive home - accident with rain barrells?
 - [x] Gets home - his parents greet him - try to feed him - he retreats to his room - sees arrowheads in jar with other items.
-- [x] He goes on jog - misty rain falling
+- [ ] He goes on jog - misty rain falling - **remembers sweet moment with him and Blair**
 - [ ] He notices first street sign - arrowhead rd. Memory of finding arrowheads in tree house lined up
 - [ ] Finds stump with playboy he hid years ago - seems too new?
 - [ ] Second street sign -  willow canyon - remembers jumping his bike - crashing ... "Jump the canyon" ... was that a willow tree at the crest?
