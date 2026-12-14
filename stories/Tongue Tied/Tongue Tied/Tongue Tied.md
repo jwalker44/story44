@@ -148,7 +148,7 @@ On either side of this new road were small eight feet long by six feet tall bloc
 
 In this infant neighborhood, most lots had homes in various stages of completion with only a couple on this outskirt appearing to have residents. Jonah noticed that the powerlines here did not swing from light pole to light pole but were instead buried underground between large metal green boxes perched periodically back from the road. He briefly pictured ghostly, ethereal electrons racing beneath the dirt and had the strange urge to dig one of the cables up, slice the vein open and witness what was truly palpitating inside. 
 
-It was not long before this street ended and Jonah had to choose, a journey to the right or one to the left. The mist turned into an annoying soggy drizzle as he turned right and continued alone along a much longer road. 
+It was not long before Arrowhead St. ended and Jonah had to choose, a journey to the right or one to the left. The mist turned into an annoying soggy drizzle as he turned right and continued alone along a much longer road. 
 
 
 

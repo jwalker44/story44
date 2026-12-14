@@ -35,12 +35,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Meta/atmospherics.md",
+                "file": "Outline.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "atmospherics"
+              "title": "Outline"
             }
           }
         ]
@@ -168,7 +168,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Tongue Tied.md",
+                "file": "Outline.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -260,10 +260,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "3b345f2af020c4ba",
+  "active": "0cbe4bc10b7637e8",
   "lastOpenFiles": [
-    "Meta/atmospherics.md",
     "Tongue Tied.md",
+    "Meta/atmospherics.md",
     "Outline.md",
     "Cast/Blaire.md",
     "Cast/Jonah.md",

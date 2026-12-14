@@ -14,9 +14,9 @@
 - [x] Gets home - his parents greet him - try to feed him - he retreats to his room - sees arrowheads in jar with other items.
 - [x] He goes on jog - misty rain falling - **remembers sweet moment with him and Blair**
 - [x] He notices first street sign - arrowhead rd. Memory of finding arrowheads in tree house lined up
-- [ ] Finds stump with playboy he hid years ago - seems too new?
 - [ ] Second street sign -  oak canyon - remembers jumping his bike - crashing ... "Jump the canyon" ... was that an oak tree at the crest?
 - [ ] Finds last street sign (- Painted Fort Circle) in cul de sac with houses being built (foundations only) and one muddy road running into the forest. Something isn't right - starts down road
+- [ ] Finds stump with playboy he hid years ago - seems too new?
 
 ## Chapter Three - Dream Catcher
 
