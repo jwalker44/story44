@@ -136,9 +136,29 @@ Back down stairs, he entered the kitchen. On the counter sat a small white plate
 
 He started off around the other half of the circular drive. Away from the clearing that the house sat in, bare branches like boney fingers seemed to reach out from either side of the drive above him. They grasped for each other and blocked out any illumination the night sky may have had. Within a few moments, however, he was born from the driveway canal into the cull-de-sac lit by a singular street light. He picked up his pace.
 
-Jonah approached the termination of this road into another one stretching left and right. When he was younger he used to race his silver dirt bike around this turn, careful not to have it slide, from remaining bits of small gravel that littered the corner, out from under him. This part always made his heart race - the idea of his skin skidding and grinding over rough hard pavement. Just after the first turn, he would turn again sharply to the left leaning his bike precariously and leave the road. His bike would drop into what he and his friends called the canyon before climbing a steep dirt hill into a lot with no home erected yet. The momentum of the frenzied peddling launched him and his bike several feet into the air. There was a small clearing at the top of this hill with a couple of stray trees encroaching the landing strip and adding an element of danger, and in this particular memory, Jonah was slightly off course.
+Jonah approached the termination of this road into another one stretching left and right. When he was younger he used to race his silver dirt bike around this turn, careful not to have it slide, from remaining bits of small gravel that littered the corner, out from under him. This part always made his heart race - the idea of his skin skidding and grinding over rough hard pavement. Just after the first turn, he would turn again sharply to the left leaning his bike precariously and leave the road. As he straightened out, his bike would drop into what he and his friends called the Canyon before climbing a steep dirt hill into a lot with no home erected yet. The momentum of the  frenzied peddling launched him and his bike several feet into the air. There was a small clearing at the top of this hill with a couple of stray trees encroaching the landing strip adding an element of danger, and in this particular memory, Jonah was slightly off course.
 
-He remembered coming to a full stop as his front tire squarely hit one of the trees. He was at least three feet in the air. With his momentum stopped in an instant, he slammed into the handle bars of his bike his head nearly striking the tree, time seemed to stop for a brief moment, and then he and his bike fell to the ground in a heap. The other boys, mouths agape, scrambled over to him.  Somehow he managed to get home. That memory was foggy at best, but he clearly remember walking the long halls of his school between classes with his arm in a cast for the eight weeks afterwards.
+He remembered coming to a full stop as his front tire squarely hit one of the trees. He was at least three feet in the air. With his momentum immediately stopped, he slammed into the handle bars of his bike his head nearly striking the tree, time seemed to stop for a brief moment, and then he and his bike fell to the ground in a heap. The other boys, mouths agape, scrambled over to him.  Somehow he managed to get home. That memory was murky at best, but he clearly remembered walking the long halls of his school between classes with his arm in a stiff, sweaty, itchy cast for the eight weeks afterwards.
+
+Today a small colonial style home sat in this lot and a white concreate driveway had buried the dirt path Jonah and his friends had biked and bled on. There was a muted gray smoke rising from the brick chimney and, from a hidden television, a pale blue flicker painted a large window sash and spilled out onto a patch of wet leaves in the yard. The leaves, just like the road outside the Parisien restaurant, seemed to writhe uncomfortably in the pulsating light. Jonah kept running.
+
+The concrete below his feet transitioned from a light gray color to an obsidian black, designating a new development that had been haphazardly stitched onto the one his father had created many years ago. This new neighborhood paved over the vast deciduous woodlands and open fields Jonah had explored during countless hours after school and on summer breaks in his youth, his own biome of running, biking, and wandering alone in the world. It was a great escape, a stronghold that anxiety could not penetrate. Like Blair, this warm, comforting haven was now gone. Tears below his eyes gathered, prepared to fall. Jonah kept running.  
+
+On either side of this new road were small eight feet long by six feet tall blocky brick walls with a weathered wooden plaque centered. In a serif script were the words "Indian Meadows" burned into the planks. To Jonah this seemed racist and off-putting, but he continued on. A street sign along the edge of this road read "Arrowhead St.". As he ran, he cold feel his young hand digging into sodden red clay and clutching an artifact from another time. The tip of a projectile used to take some life while sustaining others. He wondered how many arrowheads were lost below these new home foundations never to be found. 
+
+In this infant neighborhood, most lots had homes in various stages of completion with only a couple on this outskirt appearing to have residents. Jonah noticed that the powerlines here did not swing from light pole to light pole but were instead buried underground between large metal green boxes resting periodically back from the road. He briefly pictured ghostly, ethereal electrons racing beneath the dirt and had the strange urge to dig one of the cables up, slice the vein open and witness what was truly palpitating inside. 
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
