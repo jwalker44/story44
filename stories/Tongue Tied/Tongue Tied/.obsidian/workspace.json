@@ -191,7 +191,7 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 250,
-                  "scale": 1,
+                  "scale": 0.9999999999999993,
                   "close": true
                 }
               },
@@ -264,9 +264,10 @@
   "lastOpenFiles": [
     "Meta/atmospherics.md",
     "Tongue Tied.md",
+    "Cast/Jonah.md",
+    "Pasted image 20261218105520.png",
     "Outline.md",
     "Cast/Blaire.md",
-    "Cast/Jonah.md",
     "Locations/Briar Glen NC.md",
     "Locations/Cafe Parisien.md",
     "Locations",

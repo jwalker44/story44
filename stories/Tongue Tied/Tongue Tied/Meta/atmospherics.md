@@ -22,3 +22,5 @@ abyssal, frigid, glacial, inky, starless, moonlit, silent, foreboding, ominous, 
 - suppressed alarm
 - weightless anxiety
 - listening fear
+
+![[Pasted image 20261218105520.png]]

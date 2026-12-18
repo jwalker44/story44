@@ -25,7 +25,7 @@
 - [ ] ... tells of developing his land to create neighborhood
 - [ ] ... reminds him of the barrels
 - [ ] He remembers the day helped dig and a barrel fell over and the lid came off - saw hand with painted fingernails
-- [ ] You won't tell ... you didn't then and you wont now ... you were complicit
+- [ ] You won't tell ... you didn't then and you wont now ... you were complicit - Here comes the rain again...
 - [ ] Fuck you - turns in doorway - hit with something and stumbles down steps and into mud
 - [ ] Runs through muddy field behind cabin disoriented - sees open field with several holes and barrels set next to each one
 - [ ] Enters woods - finds treehouse with fresh wood - climbs and hides inside
