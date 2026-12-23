@@ -6,7 +6,7 @@
       {
         "id": "4862ea591b9da2d5",
         "type": "tabs",
-        "dimension": 73.4982332155477,
+        "dimension": 74.04637247569184,
         "children": [
           {
             "id": "3b345f2af020c4ba",
@@ -27,7 +27,7 @@
       {
         "id": "f4e649f6e9282129",
         "type": "tabs",
-        "dimension": 26.501766784452297,
+        "dimension": 25.953627524308153,
         "children": [
           {
             "id": "0cbe4bc10b7637e8",
@@ -105,7 +105,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 245.5
   },
   "right": {
     "id": "33c496305a5c7a82",
@@ -264,9 +264,10 @@
   "lastOpenFiles": [
     "Meta/atmospherics.md",
     "Tongue Tied.md",
+    "Cast/Silas.md",
+    "Outline.md",
     "Cast/Jonah.md",
     "Pasted image 20261218105520.png",
-    "Outline.md",
     "Cast/Blaire.md",
     "Locations/Briar Glen NC.md",
     "Locations/Cafe Parisien.md",

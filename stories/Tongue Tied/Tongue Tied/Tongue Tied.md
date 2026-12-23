@@ -1,6 +1,6 @@
 [[Outline]]
 [[atmospherics]]
-cast [[Jonah]] | [[Blaire]]
+cast [[Jonah]] | [[Blaire]] | [[Silas]]
 setting [[Briar Glen NC]] | [[Cafe Parisien]]
 ## 1. NO WARNING
 
@@ -178,34 +178,23 @@ Jonah recalled a sweltering June afternoon. His fourteen year old, unrestrained 
 
 Once he finished scanning every inch of the pictorials and centerfold and his mind and body felt unburdened, he chuckled at the cartoons and read a couple of the forums. He closed the pages and craned his neck so that his face connected with a patch of sunlight filtering down through the trees. His eyes closed and the world, except for the warm radiance of sunlight on his face, fell away for a brief few silent moments. When his eyes reopened he was peering at an oddly shaped tree with a hole in the side. He rolled up the magazine, climbed onto a low hanging limb from an adjacent tree and reverently placed the April playmate inside the small hollow. He visited her many times over the course of that summer ten years ago but by that winter she was all but forgotten, left to rot.
 
-Jonah pulled out what should have been moldy and rotting pulp but what instead felt like plastic. Those same brown sultry eyes met his gaze once again, but this time the playmates face was pressed against a plastic sleeve and the magazine itself looked brand new, newer than when he first placed in inside the tree all those summers ago. He returned the playmate to her damp prison. What was happening here in this place?
+Jonah pulled out what should have been moldy and rotting pulp but what instead felt like plastic. Those same brown sultry eyes met his gaze once again, but this time the playmates face was pressed against a plastic sleeve and the magazine itself looked brand new, newer than when he first placed it inside the tree all those summers ago. He returned the playmate to her damp prison. What was happening here in this place?
 
 ## 3 Reckoning
 
 With effort, he made it back to the road. He found a large stick and used it to scrape as much of the bound clumps of mud from his shoes as he could. Soaked and confused he continued dreamlike down the drive and into the wild, bleak woods. Once it became fully pitch black under the canopy, Jonah began to make out a dim orange glow in the distance. The drive seemed to meander its way towards that light. Stepping carefully in the dark he approached, weary of a stray branch piercing his eye or a root ensnaring his foot. 
 
-A small a-frame cabin slowly emerged around the amber light and out of the gloom. It was built from mixed, found materials into a slapdash structure. It had an expansive front porch that stretched the full length of it's facing side. Hanging from the porch were dream catchers, too many dream catchers. There were maybe forty of them hypnotically swinging with the wind, their edges shimmering from the light emanating from two unmatched lamps sitting on a table inside. This place felt alien and yet oddly familiar to Jonah. Inside a shadow grew up one of the walls. Someone was moving inside.
+A small a-frame cabin slowly emerged around the amber light and out of the gloom. It was built from mixed, found materials into a slapdash structure. It had an expansive front porch that stretched the full length of it's facing side. Hanging from the porch were dream catchers, too many dream catchers. There were maybe forty of them hypnotically swinging with the wind and clacking into each other, their edges shimmering from the light emanating from two unmatched lamps sitting on a table inside. This place felt alien and yet oddly familiar to Jonah. A shadow grew up one of the walls. Someone was moving inside.
 
-On auto pilot now Jonah approached the steps. The old splintered and cracked weathered planks that formed the stairs and porch appeared 
+Jonah approached the steps. The old splintered and cracked weathered planks that formed the stairs and porch did not convey confidence that they could support much weight, but he climbed them any way as if in a trance. Brushing swaying dream catchers to the side, he cautiously made his way to the font door. With the weight of each step the aged boards slipped up and down over the rusty nails struggling to hold them fast. The resulting squeaks were swallowed up by the shrill ringing. Jonah stood before the door.
 
+For a single beat, the world stood still. The wind stopped rushing around the cabin and through the porch. The rain slowed, and a small break in the clouds allowed the moon to paint the fallen leaves around the cabin in an ethereal glow. In the next beat, the front door swung open as the ground once again grew dark, the rain fell, and the wind quickened. The sudden movement almost made Jonah topple backwards, but a few steadying steps caught him. A grizzled older man filled the doorway. His hardened expression slowly mutated into a sly, Cheshire Cat smile. Jonah's skin prickled at the sinister expression. 
 
+"Come in, come in," the man said cordially as he turned and lumbered back inside the cabin.
 
+Jonah felt compelled to follow. He was past the point of no return now. He felt as if some grand mystery of the universe would be laid bare before him if he only kept to the path. He stepped over the threshold and into the warm, cryptic uncertainty of this strange dwelling. A large fire blazed in a stacked stone fireplace on the far wall. The enormous orange flames fought hard to stretch outside the stone walls and reach fresh dry wood, but the night easily yanked them straight up the chimney and converted each into an ineffectual smolder as they crackled in defiance and anguish along the way. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Inside, the large open space held the bare minimum of furnishings and comfort. Two old wingback chairs covered in cracked faux green leather sat next to each other at the room's center facing an old black and white cabinet television. A thread bare rug adorned with a Native American pattern covered the floor beneath. An old cot held up a stained mattress with the indentation of the old man clearly visible and some bunched up blankets and a single pillow. Across from the mattress stood a large plank table with various tools scattered on top and to one side sat a bone white plate with the cold remnants of dinner.
 
 
 
