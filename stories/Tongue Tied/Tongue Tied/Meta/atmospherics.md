@@ -10,6 +10,8 @@ unsinkable, ocean liner, RMS, Titanic, transatlantic, luxury, opulent, grand, co
 
 abyssal, frigid, glacial, inky, starless, moonlit, silent, foreboding, ominous, still, glassy, darkened, vast, infinite, isolating, haunting, ghostly, spectral, chilling, biting, numbing, desolate, lonely, submerged, drifting, echoing, whispering, shadowy, dim, frozen, brittle, jagged, looming, pale, shimmering, reflective, restless, murky, engulfing, suffocating, endless, distant, hushed, trembling, fragile, catastrophic, fateful, irreversible, solemn, elegiac
 
+moaned
+
 ## Tone 
 
 - uneasy calm

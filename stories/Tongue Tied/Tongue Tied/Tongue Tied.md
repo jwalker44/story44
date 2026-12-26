@@ -194,7 +194,36 @@ For a single beat, the world stood still. The wind stopped rushing around the ca
 
 Jonah felt compelled to follow. He was past the point of no return now. He felt as if some grand mystery of the universe would be laid bare before him if he only kept to the path. He stepped over the threshold and into the warm, cryptic uncertainty of this strange dwelling. A large fire blazed in a stacked stone fireplace on the far wall. The enormous orange flames fought hard to stretch outside the stone walls and reach fresh dry wood, but the night easily yanked them straight up the chimney and converted each into an ineffectual smolder as they crackled in defiance and anguish along the way. 
 
-Inside, the large open space held the bare minimum of furnishings and comfort. Two old wingback chairs covered in cracked faux green leather sat next to each other at the room's center facing an old black and white cabinet television. A thread bare rug adorned with a Native American pattern covered the floor beneath. An old cot held up a stained mattress with the indentation of the old man clearly visible and some bunched up blankets and a single pillow. Across from the mattress stood a large plank table with various tools scattered on top and to one side sat a bone white plate with the cold remnants of dinner.
+Inside, the large open space held the bare minimum of furnishings and comfort. Two old wingback chairs covered in cracked faux green leather sat next to each other at the room's center facing an old black and white cabinet television atop a metal wire stand. A thread bare rug adorned with a Native American pattern covered the floor beneath. An old cot held up a stained mattress with the indentation of the old man clearly visible and some bunched up blankets and a single pillow. Across from the mattress stood a large plank table with various tools and a couple of magazines scattered on top and to one side sat a bone white plate with the cold remnants of dinner. The man sat down in one of the old green chairs.
+
+"I was wondering when you'd swing by."
+
+"Who are you?" Jonah flatly inquired.
+
+"Your father's been helpin me develop my land for years now - really thought Ida seen you sooner. He's made me a wealthy man. Not like Pablo Escobar rich but enough for me. I've been able to focus more on our work the last few years - course I'm gettin on in years. Don't quite have the stamina or passions I used to, but I still been diggin a bit. Have a seat Little Nokia."
+
+"Little Nokia?" Jonah flatly inquired again. A dull ember glowed inside Jonah's brain - something hidden that was sluggishly stepping out into the light. 
+
+"Thinkin about tearing down the old cabin and buildin something new, but I've painted these walls with too many memories now. Course we don't want no one digging too deep around here, do we. Maybe I'll just get me a big tv, what d'ya think?" The old man's ropey arm stretched out to retrieve a mug seated on a small well patinaed end table between the two chairs. A small whisp of smoke snaked its way from the top of the mug towards the ceiling.
+
+The shrill ringing in Jonah's head mixed with the thunderous beating of his heart and caused his face to flush red and irritation to overtake confusion. "Who the hell are you?"
+
+"You're kiddin right Little Nokia?"
+
+"Stop calling me that!" Jonah shouted. "I don't know you!" The flash of anger was unusual for Jonah but something in this place stoked it, invisible bellows pumped wrathful oxygen into him.  
+
+"The hell you don't" the old man said as he stood. The man was old but not frail. He stood a solid six inches taller than Jonah. His sinewy appearance belied a seasoned, ironclad form. The twitching flames from the fire illuminated the left side of his face bathing his menacing expression in an orange shimmer. 
+
+As the old man loomed over him, Jonah returned to his unassuming self and cowered in the man's shadow. Softening his voice he restated, "Do you know me?"
+
+"You really don't remember me? It wasn't *that* long ago. Course the mind can play tricks, can't it?" The rain outside swelled and began to rap noisily on the old tin roof. "Here comes the rain again, Little Nokia!" the old man said amused with himself, "Falling like a memory! With you back, we might need more barrels, eh?" His laughter boomed, bouncing off the timbers of the cabin.
+
+Jonah's mind was wrenched from the cabin suddenly and set down in his fifteen year old self. It was bright and warm. He sat atop a mound in a large open field, a shovel stabbed into the dirt next to him. Muddy ooze from the present had turned into parched, sun baked dirt. He could just make out the old man's cabin mostly hidden by woods in the distance. He heard singing and glanced down the mound into a hole where the sounds emanated. The old man was there. He was younger, more vigorous. His bulky muscles heaved large clumps of the dried dirt and propelled them onto the mound next to Jonah. His name was Silas.
+
+"You gonna help or just sit there?"
+
+
+
 
 
 

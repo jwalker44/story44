@@ -35,12 +35,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Meta/atmospherics.md",
+                "file": "Cast/Silas.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "atmospherics"
+              "title": "Silas"
             }
           }
         ]
@@ -262,9 +262,9 @@
   },
   "active": "3b345f2af020c4ba",
   "lastOpenFiles": [
-    "Meta/atmospherics.md",
-    "Tongue Tied.md",
     "Cast/Silas.md",
+    "Tongue Tied.md",
+    "Meta/atmospherics.md",
     "Outline.md",
     "Cast/Jonah.md",
     "Pasted image 20261218105520.png",
