@@ -240,7 +240,17 @@ The barrels. A thunderous crackle from the fire splintered the memory and Jonah 
 
 "What you knew and didn't don't matter. I always enjoyed your company ... made it more fun for me to bring 'em home ... put 'em' in the barrels ... thinkin that we'd be out the next day ... diggin and shootin the shit. I felt less alone back then." He said smiling in his crooked memory of it all.
 
-Something in Jonah burst open in that moment. The friction of a decade of thoughts and words trying to squeeze past one another as they raced outwards began to rage inside him. He face burned with anger.  
+Something in Jonah burst open in that moment. The friction of a decade of thoughts and words trying to squeeze past one another as they raced outwards began to burn inside him. He face smoldered with anger, his body trembling. "Fuck you!" he shouted. "I didn't know what was in those barrels! You're sick ... what you did! How could you? I'm gonna call the police!" He turned to leave.
+
+"The hell you are!" roared Silas. From behind him, Jonah felt a sharp blow square between his shoulder blades. It propelled him forward, through the still open front door. He stumbled on the threshold, lurched forward two steps and fell from the porch bringing several dream catchers with him as he plunged into the gelatinous mud face first. It engulfed him and momentarily suffocated him. His back throbbing, he pushed himself up onto his knees before another blow came, this time smashing into his right temple. He toppled over, the deluge or rain rinsing a portion of the mud from his face and eyes. Lightening lit the sky momentarily and he saw Silas standing over him, a thick tree limb in his hands held high. His feet kicked recklessly as he clambered to get away. The limb swung downward with great momentum but Jonah had just managed to gain footing and scoot backwards. The wood splintered in several pieces as it hit the ground. He sprang to his feet, turned and ran half slipping in the mud.
+
+
+
+
+
+
+
+
 
 
 

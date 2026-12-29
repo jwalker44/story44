@@ -16,17 +16,17 @@
 - [x] He notices first street sign - arrowhead rd. Memory of finding arrowheads in tree house lined up
 - [x] Second street sign -  oak canyon - remembers jumping his bike - crashing ... "Jump the canyon" ... was that an oak tree at the crest?
 - [x] Finds last street sign (- Painted Fort Circle) in cul de sac with houses being built (foundations only) and one muddy road running into the forest. Something isn't right - starts down road
-- [ ] Finds stump with playboy he hid years ago - seems too new? What was this??- it was as if his childhood had come to life in this new development???
+- [x] Finds stump with playboy he hid years ago - seems too new? What was this??- it was as if his childhood had come to life in this new development???
 
 ## Chapter Three - Dream Catcher
 
-- [ ] Comes across cabin - dream catchers hanging on porch - too many
-- [ ] He enters and meets ...
-- [ ] ... tells of developing his land to create neighborhood
-- [ ] ... reminds him of the barrels
-- [ ] He remembers the day helped dig and a barrel fell over and the lid came off - saw hand with painted fingernails
-- [ ] You won't tell ... you didn't then and you wont now ... you were complicit - Here comes the rain again...
-- [ ] Fuck you - turns in doorway - hit with something and stumbles down steps and into mud
+- [x] Comes across cabin - dream catchers hanging on porch - too many
+- [x] He enters and meets ...
+- [x] ... tells of developing his land to create neighborhood
+- [x] ... reminds him of the barrels
+- [x] He remembers the day helped dig and a barrel fell over and the lid came off - saw hand with painted fingernails
+- [x] You won't tell ... you didn't then and you wont now ... you were complicit - Here comes the rain again...
+- [x] Fuck you - turns in doorway - hit with something and stumbles down steps and into mud
 - [ ] Runs through muddy field behind cabin disoriented - sees open field with several holes and barrels set next to each one
 - [ ] Enters woods - finds treehouse with fresh wood - climbs and hides inside
 - [ ] ... enters. They crash through rotten wood in the corner - Jonah is stabbed through with branch from fallen tree
