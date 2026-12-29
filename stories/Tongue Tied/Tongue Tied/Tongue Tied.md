@@ -194,7 +194,7 @@ For a single beat, the world stood still. The wind stopped rushing around the ca
 
 Jonah felt compelled to follow. He was past the point of no return now. He felt as if some grand mystery of the universe would be laid bare before him if he only kept to the path. He stepped over the threshold and into the warm, cryptic uncertainty of this strange dwelling. A large fire blazed in a stacked stone fireplace on the far wall. The enormous orange flames fought hard to stretch outside the stone walls and reach fresh dry wood, but the night easily yanked them straight up the chimney and converted each into an ineffectual smolder as they crackled in defiance and anguish along the way. 
 
-Inside, the large open space held the bare minimum of furnishings and comfort. Two old wingback chairs covered in cracked faux green leather sat next to each other at the room's center facing an old black and white cabinet television atop a metal wire stand. A thread bare rug adorned with a Native American pattern covered the floor beneath. An old cot held up a stained mattress with the indentation of the old man clearly visible and some bunched up blankets and a single pillow. Across from the mattress stood a large plank table with various tools and a couple of magazines scattered on top and to one side sat a bone white plate with the cold remnants of dinner. The man sat down in one of the old green chairs.
+Inside, the large open space held the bare minimum of furnishings and comfort. Two old wingback chairs covered in cracked faux green leather sat next to each other at the room's center facing an old black and white cabinet television atop a metal wire stand. A thread bare rug adorned with a Native American pattern covered the floor beneath. An old cot held up a stained mattress with the indentation of the old man clearly visible and some bunched up blankets and a single pillow. Across from the mattress stood a large plank table with various tools and a couple of smutty magazines scattered on top, and to one side sat a bone white plate with the cold remnants of dinner. The man sat down in one of the old green chairs.
 
 "I was wondering when you'd swing by."
 
@@ -214,13 +214,25 @@ The shrill ringing in Jonah's head mixed with the thunderous beating of his hear
 
 "The hell you don't" the old man said as he stood. The man was old but not frail. He stood a solid six inches taller than Jonah. His sinewy appearance belied a seasoned, ironclad form. The twitching flames from the fire illuminated the left side of his face bathing his menacing expression in an orange shimmer. 
 
-As the old man loomed over him, Jonah returned to his unassuming self and cowered in the man's shadow. Softening his voice he restated, "Do you know me?"
+As the old man loomed over him, Jonah relapsed into his unassuming self and cowered in the man's shadow. Softening his voice he restated, "Do you know me?"
 
 "You really don't remember me? It wasn't *that* long ago. Course the mind can play tricks, can't it?" The rain outside swelled and began to rap noisily on the old tin roof. "Here comes the rain again, Little Nokia!" the old man said amused with himself, "Falling like a memory! With you back, we might need more barrels, eh?" His laughter boomed, bouncing off the timbers of the cabin.
 
 Jonah's mind was wrenched from the cabin suddenly and set down in his fifteen year old self. It was bright and warm. He sat atop a mound in a large open field, a shovel stabbed into the dirt next to him. Muddy ooze from the present had turned into parched, sun baked dirt. He could just make out the old man's cabin mostly hidden by woods in the distance. He heard singing and glanced down the mound into a hole where the sounds emanated. The old man was there. He was younger, more vigorous. His bulky muscles heaved large clumps of the dried dirt and propelled them onto the mound next to Jonah. His name was Silas.
 
-"You gonna help or just sit there?"
+"You gonna help or just sit there boy?" Silas looked up at young Jonah squinting. His shirtless body covered in sweat reflected the sun fixed high in the midday sky. 
+
+Jonah drew the shovel from the dirt mound and jumped into the hole next to Silas. "The next arrowhead is mine!" They had found three in this hole, two of them rattled in his pocket. Jonah and the old man had dug many holes in this field over the last few years as if they were perforating the very ground around them and tempting it all to collapse and carry them into the underworld. 
+
+"This hole is done Nokia. Come on, help me role the barrel in. It's too hot. Let's finish the job. I want to breathe in the open wind." the old man said, a smile on his face.
+
+There was always a barrel. Jonah's youthful exuberance enjoyed the digging. If he were a steam engine, the digging was the safety valve releasing the pressure created by his pristine metabolism. The arrowheads were the toy in the cereal box, a bonus to keep his adolescent attention. The barrels were a quick one minute chore mixed into the digging. He never really considered them until this day. 
+
+They both clambered out of the hole before rolling the barrel in. Unlike every other time, however, the locking ring broke and sprang open and the head of the barrel fell off. Both Jonah and the old man stared silently into the hole as something slowly fell out of the opening and into the loose dirt. Five bright red teardrop shapes painted onto five pale, blood-drained fingers attached to one motionless, ivory hand connected to one wrist with faded purple rope bruises adorning. This was the moment that the ringing, quiet at first, spring from Jonah's core and swelled rapidly into the warm summer air around him. He stared transfixed struggling to comprehend what was before him.
+
+"Ah...love is a danger of a different kind. Another nightmare for my nets!" 
+
+A heat rose in Jonah's eyes as tears began to emerge. He stepped backwards his mouth agape but stumbled over a clod of soil and fell onto his back, his feet kicking 
 
 
 
