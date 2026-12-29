@@ -228,11 +228,21 @@ Jonah drew the shovel from the dirt mound and jumped into the hole next to Silas
 
 There was always a barrel. Jonah's youthful exuberance enjoyed the digging. If he were a steam engine, the digging was the safety valve releasing the pressure created by his pristine metabolism. The arrowheads were the toy in the cereal box, a bonus to keep his adolescent attention. The barrels were a quick one minute chore mixed into the digging. He never really considered them until this day. 
 
-They both clambered out of the hole before rolling the barrel in. Unlike every other time, however, the locking ring broke and sprang open and the head of the barrel fell off. Both Jonah and the old man stared silently into the hole as something slowly fell out of the opening and into the loose dirt. Five bright red teardrop shapes painted onto five pale, blood-drained fingers attached to one motionless, ivory hand connected to one wrist with faded purple rope bruises adorning. This was the moment that the ringing, quiet at first, spring from Jonah's core and swelled rapidly into the warm summer air around him. He stared transfixed struggling to comprehend what was before him.
+They both clambered out of the hole before rolling the barrel in. Unlike every other time, however, the locking ring broke and sprang open and the head of the barrel fell off. Both Jonah and the old man stared silently into the hole as something slowly fell out of the opening and into the loose dirt. Five bright red teardrop shapes painted onto five pale, blood-drained fingers attached to one motionless, ivory hand connected to one wrist with faded purple rope bruises adorning. This was the moment that the ringing, quiet at first, sprang from Jonah's core and swelled rapidly into the warm summer air around him. He stared transfixed struggling to comprehend what was before him.
 
-"Ah...love is a danger of a different kind. Another nightmare for my nets!" 
+"There now...love is indeed a danger of a different kind. Another nightmare for my nets!" Silas roared.
 
-A heat rose in Jonah's eyes as tears began to emerge. He stepped backwards his mouth agape but stumbled over a clod of soil and fell onto his back, his feet kicking 
+A heat rose in Jonah's eyes as tears began to emerge. He stepped backwards his mouth agape, stumbled over a clod of soil and fell onto his back, his feet kicking wildly as he scrambled to get away. His mouth began moving but no words escaped. There was only the sound of the dry dirt plinking off the metal barrel as he struggled. It felt like an eternity before any actual momentum caught up to him. Finally on his feet, he ran away from the atrocity he had not only just witnessed but had participated in. The world violently capsized and would never be the same, the shrill ringing now a companion that would accompany Jonah, hand in hand, throughout his life.
+
+"What's the matter Nokia? Cat got your tongue!" Silas said booming with twisted laughter. "Don't you go running your mouth boy. You knew what was in them barrels. I couldn't 'a done it without you!" The booming laughter pursued Jonah as he ran into the woods and towards home. He didn't know what was in the barrels ... did he? His internal mirror broke into a thousand pieces, each falling shard a question about who he was and what he understood about the world. Everything was shattered. In the coming years Jonah would be described as quiet and someone who mostly kept to himself. The secret of all those hot summer days in that field buried so deep in his psyche that they quickly vanished from memory into obscurity.
+
+The barrels. A thunderous crackle from the fire splintered the memory and Jonah awoke in the cabin again, Silas loomed in front of him, the fire's glow illuminating his menacing grin. "I didn't know." Jonah blurted.
+
+"What you knew and didn't don't matter. I always enjoyed your company ... made it more fun for me to bring 'em home ... put 'em' in the barrels ... thinkin that we'd be out the next day ... diggin and shootin the shit. I felt less alone back then." He said smiling in his crooked memory of it all.
+
+Something in Jonah burst open in that moment. The friction of a decade of thoughts and words trying to squeeze past one another as they raced outwards began to rage inside him. He face burned with anger.  
+
+
 
 
 
