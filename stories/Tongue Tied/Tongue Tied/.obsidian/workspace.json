@@ -16,7 +16,10 @@
               "state": {
                 "file": "Tongue Tied.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Tongue Tied"
@@ -37,7 +40,10 @@
               "state": {
                 "file": "Meta/atmospherics.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "atmospherics"
